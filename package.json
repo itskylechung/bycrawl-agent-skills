@@ -1,0 +1,32 @@
+{
+  "name": "bycrawl-agent-skills",
+  "version": "1.0.0",
+  "description": "ByCrawl agent skills for social media data extraction across 12 platforms",
+  "type": "skills",
+  "keywords": [
+    "bycrawl",
+    "social-media",
+    "data-extraction",
+    "mcp",
+    "scraping",
+    "claude",
+    "agent-skills"
+  ],
+  "author": {
+    "name": "ByCrawl",
+    "email": "support@bycrawl.com"
+  },
+  "license": "MIT",
+  "homepage": "https://bycrawl.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itskylechung/bycrawl-agent-skills"
+  },
+  "files": [
+    "skills/**",
+    "agents/**",
+    ".claude-plugin/**",
+    "gemini-extension.json",
+    "README.md"
+  ]
+}

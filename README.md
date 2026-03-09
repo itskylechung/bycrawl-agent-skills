@@ -44,10 +44,10 @@ Agent skills for social media data extraction across 12 platforms using ByCrawl 
 #### Claude Code
 
 ```bash
-# Install from the marketplace
+# Step 1: Add this repo as a marketplace source (required once)
 /plugin marketplace add https://github.com/itskylechung/bycrawl-agent-skills
 
-# Install a specific skill
+# Step 2: Install a specific skill
 /plugin install bycrawl-social-scraper@bycrawl-agent-skills
 
 # Or install all skills at once
