@@ -38,6 +38,9 @@ PLUGIN_PATH = ROOT / ".claude-plugin" / "plugin.json"
 README_PATH = ROOT / "README.md"
 SKILLS_DIR = ROOT / "skills"
 
+# Expected relative path from a skill's source directory to its SKILL.md file
+SKILL_MD_RELATIVE_PATH = "./SKILL.md"
+
 # Markers for the auto-generated skills table in README
 README_TABLE_START = "<!-- BEGIN_SKILLS_TABLE -->"
 README_TABLE_END = "<!-- END_SKILLS_TABLE -->"
@@ -192,7 +195,7 @@ def validate_marketplace(skills: list[dict[str, str]]) -> list[str]:
                 f"SKILL.md='{skill['name']}', marketplace.json='{plugin_by_source[expected_source]['name']}'"
             )
 
-    # Check: every marketplace plugin with skills has a corresponding skill
+    # Check: every marketplace plugin with skills has a corresponding skill and correct skills path
     for plugin in plugins:
         # Skip plugins that don't have skills (e.g., commands-only plugins)
         if "skills" not in plugin:
@@ -201,6 +204,13 @@ def validate_marketplace(skills: list[dict[str, str]]) -> list[str]:
             errors.append(
                 f"Marketplace plugin '{plugin['name']}' at '{plugin['source']}' has no SKILL.md"
             )
+        else:
+            # Validate that skills field points to the actual SKILL.md file
+            if plugin["skills"] != SKILL_MD_RELATIVE_PATH:
+                errors.append(
+                    f"Marketplace plugin '{plugin['name']}': skills field should be "
+                    f"'{SKILL_MD_RELATIVE_PATH}', got '{plugin['skills']}'"
+                )
 
     return errors
 
@@ -366,6 +376,28 @@ def update_versions(commit_msg: str) -> bool:
     return bumped
 
 
+def update_plugin_skills(skills: list[dict[str, str]]) -> bool:
+    """
+    Update the skills array in plugin.json to match discovered skills.
+    Returns True if the file was updated.
+    """
+    if not PLUGIN_PATH.exists():
+        return False
+
+    plugin_data = json.loads(PLUGIN_PATH.read_text(encoding="utf-8"))
+    skill_paths = sorted(
+        f"./{s['path']}/{SKILL_MD_RELATIVE_PATH.removeprefix('./')}" for s in skills
+    )
+
+    if plugin_data.get("skills") == skill_paths:
+        return False
+
+    plugin_data["skills"] = skill_paths
+    PLUGIN_PATH.write_text(json.dumps(plugin_data, indent=2) + "\n", encoding="utf-8")
+    print(f"Updated plugin.json skills array with {len(skill_paths)} entries.")
+    return True
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate AGENTS.md and manage versions")
     parser.add_argument(
@@ -394,6 +426,9 @@ def main() -> None:
             print(f"  - {error}", file=sys.stderr)
         sys.exit(1)
     print("Marketplace.json validation passed.")
+
+    # Update plugin.json skills array to match discovered skills
+    update_plugin_skills(skills)
 
     # Update README.md skills table
     if update_readme(skills):

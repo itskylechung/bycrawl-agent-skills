@@ -12,7 +12,7 @@
     {
       "name": "bycrawl-social-scraper",
       "source": "./skills/bycrawl-social-scraper",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Universal social media data extraction across 12 platforms using ByCrawl MCP. Scrape data from Threads, X/Twitter, Facebook, Reddit, LinkedIn, Xiaohongshu, TikTok, Instagram, YouTube, Dcard, and 104 Job Bank for lead generation, brand monitoring, competitor analysis, influencer discovery, trend research, and more",
       "keywords": [
         "scraper",
@@ -35,7 +35,7 @@
     {
       "name": "bycrawl-lead-generation",
       "source": "./skills/bycrawl-lead-generation",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Generate B2B/B2C leads from LinkedIn, Facebook, Instagram, X/Twitter, and 104 Job Bank using ByCrawl MCP tools",
       "keywords": [
         "leads",
@@ -55,7 +55,7 @@
     {
       "name": "bycrawl-brand-monitoring",
       "source": "./skills/bycrawl-brand-monitoring",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Track brand mentions, sentiment, and reputation across Threads, X/Twitter, Facebook, Reddit, Instagram, TikTok, YouTube, Xiaohongshu, and Dcard",
       "keywords": [
         "reputation",
@@ -75,7 +75,7 @@
     {
       "name": "bycrawl-competitor-intelligence",
       "source": "./skills/bycrawl-competitor-intelligence",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Analyze competitor social media presence, content strategy, and engagement across LinkedIn, Facebook, Instagram, TikTok, YouTube, X/Twitter, and Threads",
       "keywords": [
         "competitor",
@@ -95,7 +95,7 @@
     {
       "name": "bycrawl-market-research",
       "source": "./skills/bycrawl-market-research",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Analyze market trends, consumer sentiment, and product validation across Reddit, Xiaohongshu, Dcard, X/Twitter, and other social platforms",
       "keywords": [
         "market",
@@ -115,7 +115,7 @@
     {
       "name": "bycrawl-influencer-discovery",
       "source": "./skills/bycrawl-influencer-discovery",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Find and evaluate influencers for brand partnerships across Instagram, TikTok, YouTube, Xiaohongshu, and Threads",
       "keywords": [
         "influencer",
@@ -135,7 +135,7 @@
     {
       "name": "bycrawl-trend-analysis",
       "source": "./skills/bycrawl-trend-analysis",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Discover trending topics, hashtags, and viral content across TikTok, X/Twitter, Reddit, Instagram, Threads, Dcard, and Xiaohongshu",
       "keywords": [
         "trends",
@@ -155,7 +155,7 @@
     {
       "name": "bycrawl-content-analytics",
       "source": "./skills/bycrawl-content-analytics",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Track engagement metrics and content performance across Instagram, TikTok, YouTube, Threads, Facebook, and X/Twitter",
       "keywords": [
         "analytics",
@@ -175,7 +175,7 @@
     {
       "name": "bycrawl-audience-analysis",
       "source": "./skills/bycrawl-audience-analysis",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Understand audience demographics, behavior patterns, and engagement quality across Instagram, TikTok, YouTube, Threads, Reddit, and Facebook",
       "keywords": [
         "audience",
@@ -195,7 +195,7 @@
     {
       "name": "bycrawl-audience-enrichment",
       "source": "./skills/bycrawl-audience-enrichment",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Enrich audience segments with real-time social behavior signals from Threads, Xiaohongshu, TikTok, Instagram, and X/Twitter for deeper interest profiling",
       "keywords": [
         "audience",
@@ -215,7 +215,7 @@
     {
       "name": "bycrawl-social-keyword-signals",
       "source": "./skills/bycrawl-social-keyword-signals",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Extract early keyword and topic signals from social platforms before they appear in traditional SEO tools like Google Trends",
       "keywords": [
         "seo",
@@ -235,7 +235,7 @@
     {
       "name": "bycrawl-content-resonance",
       "source": "./skills/bycrawl-content-resonance",
-      "skills": "./",
+      "skills": "./SKILL.md",
       "description": "Analyze what content messaging and creative angles actually resonate with audiences by mining engagement patterns across Instagram, TikTok, YouTube, Xiaohongshu, and Threads",
       "keywords": [
         "content",
