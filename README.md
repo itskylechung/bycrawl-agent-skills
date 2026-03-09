@@ -45,7 +45,7 @@ Agent skills for social media data extraction across 12 platforms using ByCrawl 
 
 ```bash
 # Install from the marketplace
-/plugin marketplace add https://github.com/itskylechung/agent-skills
+/plugin marketplace add https://github.com/itskylechung/bycrawl-agent-skills
 
 # Install a specific skill
 /plugin install bycrawl-social-scraper@bycrawl-agent-skills
@@ -59,7 +59,7 @@ Agent skills for social media data extraction across 12 platforms using ByCrawl 
 Clone this repo and add it to your project's context:
 
 ```bash
-git clone https://github.com/itskylechung/agent-skills.git
+git clone https://github.com/itskylechung/bycrawl-agent-skills.git
 ```
 
 Then add the skills directory to your project's `.cursor/settings.json` or rules.
