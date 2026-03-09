@@ -191,6 +191,66 @@
       ],
       "category": "data-extraction",
       "version": "1.0.0"
+    },
+    {
+      "name": "bycrawl-audience-enrichment",
+      "source": "./skills/bycrawl-audience-enrichment",
+      "skills": "./",
+      "description": "Enrich audience segments with real-time social behavior signals from Threads, Xiaohongshu, TikTok, Instagram, and X/Twitter for deeper interest profiling",
+      "keywords": [
+        "audience",
+        "enrichment",
+        "signals",
+        "interest-graph",
+        "targeting",
+        "adtech",
+        "xiaohongshu",
+        "tiktok",
+        "threads",
+        "instagram"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    },
+    {
+      "name": "bycrawl-social-keyword-signals",
+      "source": "./skills/bycrawl-social-keyword-signals",
+      "skills": "./",
+      "description": "Extract early keyword and topic signals from social platforms before they appear in traditional SEO tools like Google Trends",
+      "keywords": [
+        "seo",
+        "keywords",
+        "signals",
+        "trending",
+        "search",
+        "reddit",
+        "dcard",
+        "xiaohongshu",
+        "tiktok",
+        "youtube"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    },
+    {
+      "name": "bycrawl-content-resonance",
+      "source": "./skills/bycrawl-content-resonance",
+      "skills": "./",
+      "description": "Analyze what content messaging and creative angles actually resonate with audiences by mining engagement patterns across Instagram, TikTok, YouTube, Xiaohongshu, and Threads",
+      "keywords": [
+        "content",
+        "resonance",
+        "copywriting",
+        "creative",
+        "messaging",
+        "engagement",
+        "instagram",
+        "tiktok",
+        "youtube",
+        "xiaohongshu"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
     }
   ]
 }

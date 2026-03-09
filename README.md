@@ -8,12 +8,15 @@ Agent skills for social media data extraction across 12 platforms using ByCrawl 
 | Name | Description | Documentation |
 |------|-------------|---------------|
 | `bycrawl-audience-analysis` | Understand audience demographics, behavior patterns, and engagement quality across Instagram, TikTok, YouTube, Threads, Reddit, and Facebook | [SKILL.md](skills/bycrawl-audience-analysis/SKILL.md) |
+| `bycrawl-audience-enrichment` | Enrich audience segments with real-time social behavior signals from Threads, Xiaohongshu, TikTok, Instagram, and X/Twitter for deeper interest profiling | [SKILL.md](skills/bycrawl-audience-enrichment/SKILL.md) |
 | `bycrawl-brand-monitoring` | Track brand mentions, sentiment, and reputation across Threads, X/Twitter, Facebook, Reddit, Instagram, TikTok, YouTube, Xiaohongshu, and Dcard | [SKILL.md](skills/bycrawl-brand-monitoring/SKILL.md) |
 | `bycrawl-competitor-intelligence` | Analyze competitor social media presence, content strategy, and engagement across LinkedIn, Facebook, Instagram, TikTok, YouTube, X/Twitter, and Threads | [SKILL.md](skills/bycrawl-competitor-intelligence/SKILL.md) |
 | `bycrawl-content-analytics` | Track engagement metrics and content performance across Instagram, TikTok, YouTube, Threads, Facebook, and X/Twitter | [SKILL.md](skills/bycrawl-content-analytics/SKILL.md) |
+| `bycrawl-content-resonance` | Analyze what content messaging and creative angles actually resonate with audiences by mining engagement patterns across Instagram, TikTok, YouTube, Xiaohongshu, and Threads | [SKILL.md](skills/bycrawl-content-resonance/SKILL.md) |
 | `bycrawl-influencer-discovery` | Find and evaluate influencers for brand partnerships across Instagram, TikTok, YouTube, Xiaohongshu, and Threads | [SKILL.md](skills/bycrawl-influencer-discovery/SKILL.md) |
 | `bycrawl-lead-generation` | Generate B2B/B2C leads from LinkedIn, Facebook, Instagram, X/Twitter, and 104 Job Bank using ByCrawl MCP tools | [SKILL.md](skills/bycrawl-lead-generation/SKILL.md) |
 | `bycrawl-market-research` | Analyze market trends, consumer sentiment, and product validation across Reddit, Xiaohongshu, Dcard, X/Twitter, and other social platforms | [SKILL.md](skills/bycrawl-market-research/SKILL.md) |
+| `bycrawl-social-keyword-signals` | Extract early keyword and topic signals from social platforms before they appear in traditional SEO tools like Google Trends | [SKILL.md](skills/bycrawl-social-keyword-signals/SKILL.md) |
 | `bycrawl-social-scraper` | Universal social media data extraction across 12 platforms using ByCrawl MCP. Scrape data from Threads, X/Twitter, Facebook, Reddit, LinkedIn, Xiaohongshu, TikTok, Instagram, YouTube, Dcard, and 104 Job Bank for lead generation, brand monitoring, competitor analysis, influencer discovery, trend research, and more | [SKILL.md](skills/bycrawl-social-scraper/SKILL.md) |
 | `bycrawl-trend-analysis` | Discover trending topics, hashtags, and viral content across TikTok, X/Twitter, Reddit, Instagram, Threads, Dcard, and Xiaohongshu | [SKILL.md](skills/bycrawl-trend-analysis/SKILL.md) |
 <!-- END_SKILLS_TABLE -->
@@ -36,14 +39,55 @@ Agent skills for social media data extraction across 12 platforms using ByCrawl 
 
 ## Installation
 
-### Claude Code
+### Step 1: Install the skills
+
+#### Claude Code
 
 ```bash
-# Add ByCrawl MCP server
+# Install from the marketplace
+/plugin marketplace add https://github.com/itskylechung/agent-skills
+
+# Install a specific skill
+/plugin install bycrawl-social-scraper@bycrawl-agent-skills
+
+# Or install all skills at once
+/plugin install bycrawl-agent-skills
+```
+
+#### Cursor / Windsurf
+
+Clone this repo and add it to your project's context:
+
+```bash
+git clone https://github.com/itskylechung/agent-skills.git
+```
+
+Then add the skills directory to your project's `.cursor/settings.json` or rules.
+
+#### Codex / Gemini CLI
+
+Point your agent to the `agents/AGENTS.md` file which contains skill descriptions and paths:
+
+```bash
+# Gemini CLI uses gemini-extension.json automatically
+# For Codex, reference agents/AGENTS.md in your configuration
+```
+
+#### Other AI tools
+
+Any AI tool that supports Markdown context can use the skills by pointing to:
+- `agents/AGENTS.md` - auto-generated skill index
+- `skills/*/SKILL.md` - individual skill documentation
+
+### Step 2: Connect the ByCrawl MCP server
+
+#### Claude Code
+
+```bash
 claude mcp add bycrawl -e BYCRAWL_API_KEY=sk_byc_xxx -- npx -y @bycrawl/mcp
 ```
 
-### Claude Desktop / Cursor
+#### Claude Desktop / Cursor
 
 Add to your MCP config:
 
@@ -60,21 +104,6 @@ Add to your MCP config:
   }
 }
 ```
-
-### Codex / Gemini CLI
-
-Point your agent to the `agents/AGENTS.md` file which contains skill descriptions and paths:
-
-```bash
-# Gemini CLI uses gemini-extension.json automatically
-# For Codex, reference agents/AGENTS.md in your configuration
-```
-
-### Other AI tools
-
-Any AI tool that supports Markdown context can use the skills by pointing to:
-- `agents/AGENTS.md` - auto-generated skill index
-- `skills/*/SKILL.md` - individual skill documentation
 
 ## Prerequisites
 
